@@ -17,15 +17,16 @@
   text-align: left;
   padding: 1rem 0.5rem; /* Space inside the button */
   background-color: #eeeeee; /* Background color of the button */
-  border: 1px solid silver; /* Border around the button */
+  border: 5px solid rgb(70, 39, 39); /* Border around the button */
   cursor: pointer; /* Changes the cursor to a pointer when hovering */
   width: 100%; /* Makes the button stretch across the full width */
   margin-top: 0.5rem; /* Adds space above each button */
-  transition: all 1s ease; /* Speed of hover animation */
+  transition: all 0.5s ease; /* Speed of hover animation */
 }
 
 .accordion-button:hover {
-  background-color: silver;/* Changes the background color when hovering */
+  background-color: rgb(162, 160, 178);
+  /* Changes the background color when hovering */
 }
 
 
@@ -78,7 +79,7 @@
 /* Basic page styles
 ----------------------------------*/
 body {
-  background-color: cornsilk; /* Background color for the whole page */
+  background-color: rgb(191, 207, 220); /* Background color for the whole page */
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
@@ -93,6 +94,7 @@ body {
 
 header h1 {
   font-size: 1.75rem;
+  
 }
 
 header h2 {
